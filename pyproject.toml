@@ -1,0 +1,4 @@
+[project]
+name = "lokaf"
+version = "0.1.0"
+description = "lokaf - fragment drop for URLs, in Python"
